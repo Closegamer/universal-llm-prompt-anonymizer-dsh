@@ -1,0 +1,6 @@
+# The prompt-anonymizer bundle patch: one local proxy plugin over the base profile.
+- insert:
+    - id: prompt-anonymizer
+      name: 'universal-llm-prompt-anonymizer-dsh'
+      config:
+        port: 8787

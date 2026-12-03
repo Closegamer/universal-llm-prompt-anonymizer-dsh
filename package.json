@@ -1,0 +1,49 @@
+{
+  "name": "universal-llm-prompt-anonymizer-dsh",
+  "version": "0.1.0",
+  "description": "Universal LLM Prompt Anonymizer for DeepSeek Harness: starts a local PII proxy so cloud models receive placeholders instead of personal data.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "src",
+    "assets",
+    "anonymizer.config.example.json"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "pii",
+    "privacy",
+    "anonymization",
+    "llm",
+    "proxy"
+  ],
+  "homepage": "https://github.com/Closegamer/universal-llm-prompt-anonymizer-dsh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Closegamer/universal-llm-prompt-anonymizer-dsh.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Closegamer/universal-llm-prompt-anonymizer-dsh/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2"
+  },
+  "engines": {
+    "node": ">=22.15"
+  },
+  "license": "MIT",
+  "author": "Closegamer"
+}
