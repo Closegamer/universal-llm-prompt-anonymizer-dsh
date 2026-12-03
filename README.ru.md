@@ -167,3 +167,7 @@ dsh plugin --profile desktop remove universal-llm-prompt-anonymizer-dsh
 ## Лицензия
 
 MIT. См. [LICENSE](LICENSE).
+
+---
+
+writtenBy('Closegamer', 2026)
