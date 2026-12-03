@@ -1,3 +1,4 @@
+// writtenBy('Closegamer', 2026)
 // Universal LLM Prompt Anonymizer for DeepSeek Harness.
 // Starts the local PII proxy with the plugin and stops it on unload.
 import path from "node:path"
